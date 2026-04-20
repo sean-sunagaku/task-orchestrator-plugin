@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Orchestrator"
+  short_description: "Track long tasks in dated run directories and close them with worker plus validator subagents."
+  default_prompt: "Use $task-orchestrator to create or reuse a dated run directory for this work, split it into tracked task files, delegate disjoint implementation slices to worker subagents, and run validator subagents before closing each implementation-heavy task."

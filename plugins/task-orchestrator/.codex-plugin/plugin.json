@@ -1,0 +1,36 @@
+{
+  "name": "task-orchestrator",
+  "version": "0.1.0",
+  "description": "Turn large requests into dated run directories with tracked task files, execution ownership, and verification logs.",
+  "author": {
+    "name": "babashunsuke",
+    "url": "https://github.com/sean-sunagaku"
+  },
+  "license": "MIT",
+  "keywords": [
+    "task-orchestration",
+    "planning",
+    "workflow",
+    "project-management",
+    "codex-plugin"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Task Orchestrator",
+    "shortDescription": "Break long work into tracked task files and close with verification",
+    "longDescription": "A Codex plugin that turns large requests into dated run directories, index files, and child tasks. It keeps progress durable on disk, encourages bounded worker delegation, and requires concrete verification before implementation-heavy tasks are closed.",
+    "developerName": "babashunsuke",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Review"
+    ],
+    "websiteURL": "https://github.com/sean-sunagaku",
+    "defaultPrompt": [
+      "Use $task-orchestrator to create or reuse a dated run directory for this work and split it into tracked task files.",
+      "Turn this large request into an execution-ready tracker with dependencies, blockers, and clear next actions.",
+      "Before closing each implementation-heavy task, record concrete verification and keep the index up to date."
+    ],
+    "brandColor": "#2F6F5E"
+  }
+}

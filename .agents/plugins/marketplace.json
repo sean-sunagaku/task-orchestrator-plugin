@@ -1,0 +1,20 @@
+{
+  "name": "task-orchestrator-marketplace",
+  "interface": {
+    "displayName": "Task Orchestrator Plugins"
+  },
+  "plugins": [
+    {
+      "name": "task-orchestrator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/task-orchestrator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
